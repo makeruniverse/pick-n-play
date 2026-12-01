@@ -24,7 +24,7 @@ from scservo_sdk import PacketHandler, PortHandler
 PORTS = ("/dev/ttyACM0", "/dev/ttyACM1")
 BAUD = 1_000_000
 S = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_"
-BUSES = {"follower": S + "5970073917-if00", "leader": S + "5970072402-if00"}
+BUSES = {"follower": S + "5970073655-if00", "leader": S + "5970072402-if00"}
 
 
 def watch(secs):

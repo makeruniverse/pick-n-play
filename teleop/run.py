@@ -28,7 +28,7 @@ import threading
 import time
 
 FPS      = 60     # same as lerobot-teleoperate
-FOLLOWER = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5970073917-if00"
+FOLLOWER = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5970073655-if00"
 LEADER   = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5970072402-if00"
 
 # Calibrated LeRobot units: body joints -100..100, gripper 0..100.

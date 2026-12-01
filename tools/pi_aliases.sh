@@ -180,7 +180,7 @@ pnp-arm-calibrate() (
     sudo systemctl stop teleop
     cp -a ~/.cache/huggingface/lerobot/calibration ~/calibration.bak-$(date +%Y%m%d-%H%M)
     [ "${1:-follower}" = leader ] || $py/lerobot-calibrate --robot.type=so101_follower \
-        --robot.port=${s}5970073917-if00 --robot.id=my_follower_arm
+        --robot.port=${s}5970073655-if00 --robot.id=my_follower_arm
     [ "${1:-leader}" = follower ] || $py/lerobot-calibrate --teleop.type=so101_leader \
         --teleop.port=${s}5970072402-if00 --teleop.id=my_leader_arm
 )
